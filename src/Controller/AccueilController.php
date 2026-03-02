@@ -20,7 +20,7 @@ final class AccueilController extends AbstractController
     public function bonjour(string $prenom): Response
     {
         return new Response("<h1>Bonjour $prenom ! Bienvenue sur Symfony 7.4</h1>");
-    <}
+    }
 
     #[Route('/profil/{id}', name: 'app_profil', requirements: ['id' => '\d+'], defaults: ['id' => 1])]
     public function profil(int $id): Response
